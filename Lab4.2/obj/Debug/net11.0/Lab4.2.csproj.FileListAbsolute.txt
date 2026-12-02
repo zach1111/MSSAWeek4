@@ -1,0 +1,17 @@
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.AssemblyInfoInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.AssemblyInfo.cs
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.csproj.CoreCompileInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.sourcelink.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\bin\Debug\net11.0\Lab4.2.exe
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\bin\Debug\net11.0\Lab4.2.deps.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\bin\Debug\net11.0\Lab4.2.runtimeconfig.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\bin\Debug\net11.0\Lab4.2.runtimeconfig.dev.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\bin\Debug\net11.0\Lab4.2.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\bin\Debug\net11.0\Lab4.2.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\refint\Lab4.2.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.genruntimeconfig.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\ref\Lab4.2.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAChallengeLabs\Lab4.2\obj\Debug\net11.0\Lab4.2.csproj.Up2Date
