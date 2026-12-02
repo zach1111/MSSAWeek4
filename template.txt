@@ -1,0 +1,21 @@
+using System.ComponentModel;
+
+public class Product
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+    public decimal Price { get; set; }
+}
+
+private BindingList<Product> _products;
+
+private void Form1_Load(object sender, EventArgs e)
+{
+    _products = new BindingList<Product>
+    {
+        new Product { Id = 1, Name = "Keyboard", Price = 49.99m },
+        new Product { Id = 2, Name = "Mouse", Price = 25.50m }
+    };
+
+    dataGridView1.DataSource = _products;
+}

@@ -1,0 +1,44 @@
+﻿namespace Assignment4._2._1
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void LoginButton_Click(object sender, EventArgs e)
+        {
+            if (UserIdTextBox.Text.Trim() == "Teacher" &&
+                PasswordTextBox.Text == "Admin")
+            {
+                PasswordTextBox.Clear();
+
+                using TeacherForm teacherForm = new TeacherForm();
+                Hide();
+                teacherForm.ShowDialog();
+                Show();
+            }
+            else
+            {
+                MessageBox.Show(
+                    "Invalid user ID or password.",
+                    "Login Failed",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning);
+
+                PasswordTextBox.Clear();
+                PasswordTextBox.Focus();
+            }
+        }
+
+        private void PasswordTextBox_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                LoginButton_Click(sender, e);
+            }
+        }
+    }
+}

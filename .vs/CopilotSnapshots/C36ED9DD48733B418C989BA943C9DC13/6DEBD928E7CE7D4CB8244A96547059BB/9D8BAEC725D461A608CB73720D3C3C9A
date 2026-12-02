@@ -1,0 +1,125 @@
+﻿using System.ComponentModel;
+using System.Globalization;
+
+namespace Assignment4._2._1
+{
+    public partial class TeacherForm : Form
+    {
+        private readonly BindingList<Student> students = new BindingList<Student>();
+
+        public TeacherForm()
+        {
+            InitializeComponent();
+        }
+
+        private void TeacherForm_Load(object sender, EventArgs e)
+        {
+            StudentGridView.DataSource = students;
+        }
+
+        private void AddButton_Click(object sender, EventArgs e)
+        {
+            if (!int.TryParse(StudentIdTextBox.Text.Trim(), out int studentId) || studentId <= 0)
+            {
+                MessageBox.Show("Enter a valid positive Student ID.", "Invalid ID", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                StudentIdTextBox.Focus();
+                return;
+            }
+
+            string studentName = StudentNameTextBox.Text.Trim();
+            if (string.IsNullOrWhiteEmpty(studentName))
+            {
+                MessageBox.Show("Enter the student's name.", "Missing Name", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                StudentNameTextBox.Focus();
+                return;
+            }
+
+            if (!decimal.TryParse(GpaTextBox.Text.Trim(), NumberStyles.Number, CultureInfo.CurrentCulture, out decimal gpa) || gpa < 0 || gpa > 4)
+            {
+                MessageBox.Show("Enter a GPA from 0.0 through 4.0.", "Invalid GPA", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                GpaTextBox.Focus();
+                return;
+            }
+
+            if (students.Any(student => student.StudentId == studentId))
+            {
+                MessageBox.Show("A student with this ID already exists.", "Duplicate ID", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                StudentIdTextBox.Focus();
+                return;
+            }
+
+            students.Add(new Student
+            {
+                StudentId = studentId,
+                StudentName = studentName,
+                GPA = gpa
+            });
+
+            ClearInputFields();
+            SaveHighestGpaStudent();
+        }
+
+        private void DeleteButton_Click(object sender, EventArgs e)
+        {
+            Student? selectedStudent = StudentGridView.CurrentRow?.DataBoundItem as Student;
+
+            if (selectedStudent == null)
+            {
+                MessageBox.Show("Select a student to delete.", "No Selection", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            DialogResult result = MessageBox.Show(
+                $"Delete {selectedStudent.StudentName}?",
+                "Confirm Delete",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question);
+
+            if (result == DialogResult.Yes)
+            {
+                students.Remove(selectedStudent);
+                SaveHighestGpaStudent();
+            }
+        }
+
+        private void SaveHighestGpaStudent()
+        {
+            string filePath = Path.Combine(Application.StartupPath, "highest_gpa_student.txt");
+
+            if (students.Count == 0)
+            {
+                File.WriteAllText(filePath, "No students are currently saved.");
+                HighestGpaLabel.Text = "Highest GPA: none";
+                return;
+            }
+
+            Student highest = students.Aggregate((first, second) =>
+                second.GPA > first.GPA ? second : first);
+
+            string details = $"Student ID: {highest.StudentId}{Environment.NewLine}" +
+                             $"Student Name: {highest.StudentName}{Environment.NewLine}" +
+                             $"GPA: {highest.GPA:0.00}";
+
+            File.WriteAllText(filePath, details);
+            HighestGpaLabel.Text = $"Highest GPA: {highest.GPA:0.00} - {highest.StudentName}";
+        }
+
+        private void ClearInputFields()
+        {
+            StudentIdTextBox.Clear();
+            StudentNameTextBox.Clear();
+            GpaTextBox.Clear();
+            StudentIdTextBox.Focus();
+        }
+
+        private void StudentGridView_SelectionChanged(object sender, EventArgs e)
+        {
+            if (StudentGridView.CurrentRow?.DataBoundItem is Student student)
+            {
+                StudentIdTextBox.Text = student.StudentId.ToString(CultureInfo.CurrentCulture);
+                StudentNameTextBox.Text = student.StudentName;
+                GpaTextBox.Text = student.GPA.ToString(CultureInfo.CurrentCulture);
+            }
+        }
+    }
+}

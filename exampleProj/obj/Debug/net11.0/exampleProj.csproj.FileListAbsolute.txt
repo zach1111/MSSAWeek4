@@ -1,0 +1,16 @@
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\bin\Debug\net11.0\exampleProj.exe
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\bin\Debug\net11.0\exampleProj.deps.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\bin\Debug\net11.0\exampleProj.runtimeconfig.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\bin\Debug\net11.0\exampleProj.runtimeconfig.dev.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\bin\Debug\net11.0\exampleProj.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\bin\Debug\net11.0\exampleProj.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleProj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleProj.AssemblyInfoInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleProj.AssemblyInfo.cs
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleProj.csproj.CoreCompileInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleProj.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\refint\exampleProj.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleProj.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleProj.genruntimeconfig.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\ref\exampleProj.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\exampleProj\obj\Debug\net11.0\exampleP.42D4AB9E.Up2Date

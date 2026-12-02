@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\teacherform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:teacherform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:teacherform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|c:\\users\\zmakk\\onedrive\\desktop\\mssa\\mssa assignments\\mssaweek4\\assignment4.2.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D9DED88-EE6B-44EF-B092-27164B0B8A52}|Assignment4.2.1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Student.cs",
+              "RelativeDocumentMoniker": "Student.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Student.cs",
+              "RelativeToolTip": "Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:35:29.994Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TeacherForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\TeacherForm.cs",
+              "RelativeDocumentMoniker": "TeacherForm.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\TeacherForm.cs [Design]",
+              "RelativeToolTip": "TeacherForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T19:21:57.98Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:57:16.8Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeacherForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\TeacherForm.Designer.cs",
+              "RelativeDocumentMoniker": "TeacherForm.Designer.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\TeacherForm.Designer.cs",
+              "RelativeToolTip": "TeacherForm.Designer.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAQwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:35:52.685Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeacherForm.cs",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\TeacherForm.cs",
+              "RelativeDocumentMoniker": "TeacherForm.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\TeacherForm.cs",
+              "RelativeToolTip": "TeacherForm.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwBIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:35:40.464Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAIwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T18:35:26.159Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:25:22.317Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\zmakk\\OneDrive\\Desktop\\MSSA\\MSSA Assignments\\MSSAWeek4\\Assignment4.2.1\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:21:50.189Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

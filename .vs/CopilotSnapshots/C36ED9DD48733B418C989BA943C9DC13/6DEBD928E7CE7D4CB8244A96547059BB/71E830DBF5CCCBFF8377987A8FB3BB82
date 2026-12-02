@@ -1,0 +1,78 @@
+﻿namespace Assignment4._2._1
+{
+    partial class Form1
+    {
+        /// <summary>
+        ///  Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        ///  Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            components = new System.ComponentModel.Container();
+            UserIdTextBox = new TextBox();
+            PasswordTextBox = new TextBox();
+            LoginButton = new Button();
+            Label userIdLabel = new Label();
+            Label passwordLabel = new Label();
+
+            userIdLabel.AutoSize = true;
+            userIdLabel.Location = new Point(95, 70);
+            userIdLabel.Text = "User ID";
+
+            passwordLabel.AutoSize = true;
+            passwordLabel.Location = new Point(95, 115);
+            passwordLabel.Text = "Password";
+
+            UserIdTextBox.Location = new Point(95, 90);
+            UserIdTextBox.Size = new Size(210, 23);
+
+            PasswordTextBox.Location = new Point(95, 135);
+            PasswordTextBox.Size = new Size(210, 23);
+            PasswordTextBox.UseSystemPasswordChar = true;
+            PasswordTextBox.KeyDown += PasswordTextBox_KeyDown;
+
+            LoginButton.Location = new Point(95, 180);
+            LoginButton.Size = new Size(210, 32);
+            LoginButton.Text = "Login";
+            LoginButton.Click += LoginButton_Click;
+
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(400, 300);
+            Controls.Add(userIdLabel);
+            Controls.Add(passwordLabel);
+            Controls.Add(UserIdTextBox);
+            Controls.Add(PasswordTextBox);
+            Controls.Add(LoginButton);
+            Text = "Teacher Login";
+            StartPosition = FormStartPosition.CenterScreen;
+            AcceptButton = LoginButton;
+        }
+
+        private TextBox UserIdTextBox;
+        private TextBox PasswordTextBox;
+        private Button LoginButton;
+
+        #endregion
+    }
+}

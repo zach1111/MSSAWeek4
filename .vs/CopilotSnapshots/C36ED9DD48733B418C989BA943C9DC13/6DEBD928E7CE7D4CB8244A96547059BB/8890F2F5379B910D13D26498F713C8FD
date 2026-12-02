@@ -1,0 +1,101 @@
+﻿namespace Assignment4._2._1
+{
+    partial class TeacherForm
+    {
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        private void InitializeComponent()
+        {
+            components = new System.ComponentModel.Container();
+            StudentIdTextBox = new TextBox();
+            StudentNameTextBox = new TextBox();
+            GpaTextBox = new TextBox();
+            AddButton = new Button();
+            DeleteButton = new Button();
+            StudentGridView = new DataGridView();
+            HighestGpaLabel = new Label();
+            Label studentIdLabel = new Label();
+            Label studentNameLabel = new Label();
+            Label gpaLabel = new Label();
+
+            studentIdLabel.AutoSize = true;
+            studentIdLabel.Location = new Point(20, 20);
+            studentIdLabel.Text = "Student ID";
+
+            studentNameLabel.AutoSize = true;
+            studentNameLabel.Location = new Point(160, 20);
+            studentNameLabel.Text = "Student Name";
+
+            gpaLabel.AutoSize = true;
+            gpaLabel.Location = new Point(340, 20);
+            gpaLabel.Text = "GPA";
+
+            StudentIdTextBox.Location = new Point(20, 40);
+            StudentIdTextBox.Size = new Size(120, 23);
+
+            StudentNameTextBox.Location = new Point(160, 40);
+            StudentNameTextBox.Size = new Size(160, 23);
+
+            GpaTextBox.Location = new Point(340, 40);
+            GpaTextBox.Size = new Size(80, 23);
+
+            AddButton.Location = new Point(440, 38);
+            AddButton.Size = new Size(80, 27);
+            AddButton.Text = "Add";
+            AddButton.Click += AddButton_Click;
+
+            DeleteButton.Location = new Point(530, 38);
+            DeleteButton.Size = new Size(80, 27);
+            DeleteButton.Text = "Delete";
+            DeleteButton.Click += DeleteButton_Click;
+
+            StudentGridView.AllowUserToAddRows = false;
+            StudentGridView.AllowUserToDeleteRows = false;
+            StudentGridView.Location = new Point(20, 90);
+            StudentGridView.Size = new Size(590, 250);
+            StudentGridView.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            StudentGridView.MultiSelect = false;
+            StudentGridView.ReadOnly = true;
+            StudentGridView.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            StudentGridView.SelectionChanged += StudentGridView_SelectionChanged;
+
+            HighestGpaLabel.AutoSize = true;
+            HighestGpaLabel.Location = new Point(20, 355);
+            HighestGpaLabel.Text = "Highest GPA: none";
+
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(630, 390);
+            Controls.Add(studentIdLabel);
+            Controls.Add(studentNameLabel);
+            Controls.Add(gpaLabel);
+            Controls.Add(StudentIdTextBox);
+            Controls.Add(StudentNameTextBox);
+            Controls.Add(GpaTextBox);
+            Controls.Add(AddButton);
+            Controls.Add(DeleteButton);
+            Controls.Add(StudentGridView);
+            Controls.Add(HighestGpaLabel);
+            Text = "Teacher Student Management";
+            StartPosition = FormStartPosition.CenterScreen;
+            Load += TeacherForm_Load;
+        }
+
+        private TextBox StudentIdTextBox;
+        private TextBox StudentNameTextBox;
+        private TextBox GpaTextBox;
+        private Button AddButton;
+        private Button DeleteButton;
+        private DataGridView StudentGridView;
+        private Label HighestGpaLabel;
+    }
+}
