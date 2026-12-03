@@ -1,0 +1,17 @@
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\bin\Debug\net11.0\LINQexercises.exe
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\bin\Debug\net11.0\LINQexercises.deps.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\bin\Debug\net11.0\LINQexercises.runtimeconfig.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\bin\Debug\net11.0\LINQexercises.runtimeconfig.dev.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\bin\Debug\net11.0\LINQexercises.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\bin\Debug\net11.0\LINQexercises.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.AssemblyInfoInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.AssemblyInfo.cs
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.csproj.CoreCompileInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.sourcelink.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\refint\LINQexercises.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexercises.genruntimeconfig.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\ref\LINQexercises.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\LINQexercises\obj\Debug\net11.0\LINQexer.5E5D8042.Up2Date
