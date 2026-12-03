@@ -1,0 +1,17 @@
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\bin\Debug\net11.0\Assignment4.3.3.exe
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\bin\Debug\net11.0\Assignment4.3.3.deps.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\bin\Debug\net11.0\Assignment4.3.3.runtimeconfig.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\bin\Debug\net11.0\Assignment4.3.3.runtimeconfig.dev.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\bin\Debug\net11.0\Assignment4.3.3.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\bin\Debug\net11.0\Assignment4.3.3.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.AssemblyInfoInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.AssemblyInfo.cs
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.csproj.CoreCompileInputs.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.sourcelink.json
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\refint\Assignment4.3.3.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.pdb
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignment4.3.3.genruntimeconfig.cache
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\ref\Assignment4.3.3.dll
+C:\Users\zmakk\OneDrive\Desktop\MSSA\MSSA Assignments\MSSAWeek4\Assignment4.3.3\obj\Debug\net11.0\Assignme.B190D86A.Up2Date
