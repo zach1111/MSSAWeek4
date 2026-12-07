@@ -233,6 +233,87 @@ void Exercise13()
 
 }
 
+void Exercise14()
+{
+/*Exercise 14: Flattening Nested Lists
+Practice Problem: Given a list of Department objects, where each department has a List<Employee>,
+flatten this into a single IEnumerable<Employee>.
+Purpose: This exercise helps you practice using SelectMany() to flatten a collection of collections 
+into one single sequence, rather than a sequence of lists.
+Given Input: Engineering (Alice, Bob), Sales (Charlie), Marketing (Dave, Eve)=
+*/    
+    ExDeclare(14);
+    List<Ex14Department> departments =
+    [
+        new("Engineering", [new("Alice"), new("Bob")]),
+        new("Sales", [new("Charlie")]),
+        new("Marketing", [new("Dave"), new("Eve")])
+    ];
+
+    List<Ex14Employee> employeeList = departments.SelectMany(d => d.EmployeeList)
+        .ToList();
+
+    Console.WriteLine($"Flattened list of employees: {string.Join(", ", employeeList.Select(n => n.Name))}");
+
+}
+
+
+void Exercise15()
+{
+    /*Exercise 15: Finding Unique Characters
+    Practice Problem: Given a sentence, extract a list of all unique characters used, sorted alphabetically.
+    Purpose: This exercise helps you practice treating a string as a sequence of characters in LINQ, 
+    chaining Where(), Distinct(), and OrderBy() together.
+    */
+    ExDeclare(15);
+    string sentence = "the quick brown fox";
+
+    List<char> uniqueChars = sentence.Where(c => c != ' ') //filter out spaces
+        .Distinct() //gets rid of repeats
+        .OrderBy(c => c) //orders by default char sorting (alphabetical)
+        .ToList(); //convert IEnumerable to list
+    
+    Console.WriteLine($"unique chars: {string.Join(", ",uniqueChars)}");
+
+}
+
+
+void Exercise16()
+{
+    /*
+    Exercise 16: Projecting with Index 
+    Practice Problem: Given a list of strings, return a new string array where each item looks like "Index: {index}, Value: {value}".
+    Purpose: This exercise helps you practice using the overload of Select() that provides each element's position, 
+    useful when the index itself is part of the output.
+    Given Input: 
+    */
+    ExDeclare(16);
+    List<string> items = [ "Red", "Green", "Blue" ];
+    List<string> newItems = items.Select((value, index) => $"Index: {index}, Value: {value}").ToList();
+    foreach (string i in newItems)
+    {
+        Console.WriteLine(i);
+    }
+}
+
+void Exercise17()
+{
+    /*
+    Exercise 17: Zipping Two Arrays Together
+    Practice Problem: Use Zip to combine an array of first names and an array of last names into a single "First Last" string array.
+    Purpose: This exercise helps you practice using Zip() to pair up elements from two sequences by their 
+    position and combine them into a single result.
+    */
+    ExDeclare(17);
+    List<string> firstNames = [ "John", "Jane", "Jim" ];
+    List<string> lastNames = [ "Doe", "Smith", "Brown" ];
+
+    List<string> combinedNames = firstNames.Zip(lastNames, (first, last) => $"{first} {last}").ToList();
+    Console.WriteLine($"Full names: {string.Join(", ", combinedNames)}");
+
+
+}
+
 Exercise1();
 Exercise2();
 Exercise3();
@@ -246,8 +327,10 @@ Exercise10();
 Exercise11();
 Exercise12();
 Exercise13();
-
-
+Exercise14();
+Exercise15();
+Exercise16();
+Exercise17();
 
 void ExDeclare(int exerciseNumber)
 {
@@ -256,3 +339,6 @@ void ExDeclare(int exerciseNumber)
 
 record Ex12User(int Id, string Name, string Email);
 record Ex13Product(string Name, decimal Price);
+
+record Ex14Employee(string Name);
+record Ex14Department(string Name, List<Ex14Employee> EmployeeList);
